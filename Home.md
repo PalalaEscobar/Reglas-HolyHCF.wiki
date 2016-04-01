@@ -23,3 +23,5 @@
 **[Faltas gravisimas = ban permanente]**
 **[Faltas graves = tempban | si se repite luego del tempban será permanente]**
 **[Faltas leves = mute (5 a 30min) kick (si se repite tempban)]**
+
+Reglas aun no finalizadas. Ult update: 01/04/2016. HolyHCF®
