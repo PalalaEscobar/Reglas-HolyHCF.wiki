@@ -21,5 +21,5 @@
 --------------------------------------------------------------------------------------------------------------------------
 
 **[Faltas gravisimas = ban permanente]**
-[Faltas graves = tempban | si se repite luego del tempban será permanente]
-[Faltas leves = mute (5 a 30min) kick (si se repite tempban)]**
+**[Faltas graves = tempban | si se repite luego del tempban será permanente]**
+**[Faltas leves = mute (5 a 30min) kick (si se repite tempban)]**
